@@ -531,6 +531,7 @@ This list results from Pull Requests, reviews, ideas, and work done by 1600+ peo
 
 ## CI and CD
 
+  * [Blacksmith](https://blacksmith.sh) - Faster, cheaper GitHub Actions runners. Free tier includes 3,000 minutes/month; paid plans are usage-based and typically faster than stock GitHub runners.
   * [appcircle.io](https://appcircle.io) - An enterprise-grade mobile DevOps platform that automates the build, test, and publish store of mobile apps for faster, efficient release cycle. Free for 30 minutes max build time per build, 20 monthly builds and 1 concurrent build.
   * [appveyor.com](https://www.appveyor.com/) - CD service for Windows, free for Open Source
   * [bitrise.io](https://www.bitrise.io/) - A CI/CD for mobile apps, native or hybrid. With 200 free builds/month 10 min build time and two team members. OSS projects get 45 min build time, +1 concurrency and unlimited team size.
